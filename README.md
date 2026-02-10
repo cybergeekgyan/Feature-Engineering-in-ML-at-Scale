@@ -61,3 +61,4 @@ Online inference
 | Hands-On Machine Learning |
 | Designing Data-Intensive Applications |
 | Generative AI with LLMs |
+| Pattern Recognition and Machine Learning |
